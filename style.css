@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #b91212, #b16c2b);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    background: rgb(32, 122, 173);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.514);
+    width: 400px;
+    max-height: 500px;
+    overflow-y: auto;
+    text-align: center;
+}
+
+input {
+    width: 90%;
+    padding: 8px;
+    margin: 5px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+
+button {
+    padding: 10px 15px;
+    margin-top: 10px;
+    background: #4facfe;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0077ff;
+}
+
+.calculate-btn {
+    background: #28a745;
+}
+
+.calculate-btn:hover {
+    background: #1e7e34;
+}
+
+#result {
+    margin-top: 15px;
+    color: #333;
+}
